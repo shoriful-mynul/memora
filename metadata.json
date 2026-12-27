@@ -1,0 +1,6 @@
+{
+  "name": "Memora",
+  "description": "Remember more. Understand better. Your personal knowledge intelligence system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
